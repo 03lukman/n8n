@@ -1,0 +1,10 @@
+# File Konfigurasi
+.env
+
+# Data & Database (Jangan pernah dimasukkan ke Git)
+data/
+
+# System files & Editor backups
+.compose.swp
+*.log
+.DS_Store
